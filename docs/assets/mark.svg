@@ -1,5 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
-  <path d="M20 1 39 11 20 21 1 11Z" fill="#0d887f"/>
-  <path d="m1 20 6-3.2 13 6.9 13-6.9 6 3.2-19 10Z" fill="#346888"/>
-  <path d="m1 29 6-3.2 13 6.9 13-6.9 6 3.2-19 10Z" fill="#152c48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 72" fill="none">
+  <g stroke="#243d64" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#b9e4ff" d="M9 31 11 9Q12 3 17 6L34 18m12 0L63 6Q68 3 69 9L71 31"/>
+    <path fill="#f4fbff" d="M39 15C62 15 74 22 74 43S59 66 40 66 6 63 6 43 18 15 39 15Z"/>
+    <rect x="3" y="35" width="8" height="17" rx="4" fill="#74c9ff"/>
+    <rect x="69" y="35" width="8" height="17" rx="4" fill="#74c9ff"/>
+    <path fill="#c7b3ff" d="M40 15V9"/>
+    <circle cx="40" cy="7" r="4.8" fill="#ffd17d"/>
+    <path fill="#e0efff" d="M34 37Q40 34 46 37"/>
+    <circle cx="25.5" cy="38" r="12" fill="#a5e49e"/>
+    <circle cx="54.5" cy="38" r="12" fill="#cebcff"/>
+    <path d="M35 54q5 6 10 0"/>
+  </g>
+  <path d="m15 13 7 4-7 4Zm50 0-7 4 7 4Z" fill="#ea94b6"/>
+  <g fill="#243d64">
+    <ellipse cx="26" cy="38" rx="5" ry="7"/><ellipse cx="54" cy="38" rx="5" ry="7"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="24.5" cy="35.5" r="2.2"/><circle cx="52.5" cy="35.5" r="2.2"/>
+  </g>
+  <path d="M20 54h6m28 0h6" stroke="#ffa6ae" stroke-width="4" stroke-linecap="round"/>
 </svg>

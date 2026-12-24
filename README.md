@@ -6,18 +6,18 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-06766d?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
 [![BibTeX](https://img.shields.io/badge/BibTeX-Citation-39587a?style=for-the-badge)](./docs/citation.bib)
 
-<a href="https://yidamyth.github.io/">Yida Chen</a><sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
+Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
 
 <sup>1</sup> Kunming University of Science and Technology &nbsp; <sup>2</sup> Yunnan University &nbsp; <sup>3</sup> Hefei University of Technology<br>
 <sup>*</sup> Corresponding author
 
 **English** · [简体中文](./README_CN.md) · [Project page](https://yidamyth.github.io/CoT-RLFuse/)
 
+**We will open-source the code when the final version of the paper is published. Thank you for your interest in CoT-RLFuse!**
+
 </div>
 
 ## CoT-RLFuse
-
-This is the official repository for our ICLR 2027 paper. The implementation will be released here.
 
 A pedestrian visible in an infrared image can fade into the background after fusion. Enhancing textures from the visible image can also introduce artifacts. CoT-RLFuse checks how well targets, structures and textures survive each fusion stage. During training, it compares multiple candidates to learn how to balance thermal saliency and visible detail across scenes.
 
@@ -38,10 +38,22 @@ A pedestrian visible in an infrared image can fade into the background after fus
 ## Citation
 
 ```bibtex
-@inproceedings{chen2027rethinking,
+@inproceedings{CoT-RLFuse_2027,
   title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
-  author    = {Chen, Yida and Li, Huafeng and Wang, Wen and Zhang, Yafei and Li, Pu and Liu, Yu},
+  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
 }
 ```
+
+## Contact
+
+If you have any questions, please email us at [yida_myth@163.com](mailto:yida_myth@163.com) or [open an issue](https://github.com/yidamyth/CoT-RLFuse/issues). We will get back to you as soon as possible.
+
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
+  <img alt="GitHub star history for CoT-RLFuse" src="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
+</picture>

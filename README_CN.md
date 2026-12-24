@@ -6,18 +6,18 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-06766d?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
 [![BibTeX](https://img.shields.io/badge/BibTeX-Citation-39587a?style=for-the-badge)](./docs/citation.bib)
 
-<a href="https://yidamyth.github.io/">Yida Chen</a><sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
+Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
 
 <sup>1</sup> 昆明理工大学 &nbsp; <sup>2</sup> 云南大学 &nbsp; <sup>3</sup> 合肥工业大学<br>
 <sup>*</sup> 通讯作者
 
 [English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
 
+**我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！**
+
 </div>
 
 ## CoT-RLFuse
-
-本仓库为 ICLR 2027 论文《Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization》的官方项目仓库。论文代码将于后续发布。
 
 红外图像中的行人可能在融合后变得不够明显，可见光中的纹理也可能因过度增强而产生伪影。CoT-RLFuse 在融合过程中逐层检查目标、结构和纹理的保留情况，并在训练时比较多个候选结果的相对质量，学习如何在不同场景下兼顾热目标与纹理细节。
 
@@ -38,10 +38,22 @@
 ## 引用
 
 ```bibtex
-@inproceedings{chen2027rethinking,
+@inproceedings{CoT-RLFuse_2027,
   title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
-  author    = {Chen, Yida and Li, Huafeng and Wang, Wen and Zhang, Yafei and Li, Pu and Liu, Yu},
+  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
 }
 ```
+
+## 联系方式
+
+如有任何问题，欢迎通过邮件 [yida_myth@163.com](mailto:yida_myth@163.com) 联系我们，也可以在 [GitHub Issues](https://github.com/yidamyth/CoT-RLFuse/issues) 中提问。我们会尽快回复。
+
+## Star 历史
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
+  <img alt="CoT-RLFuse 的 GitHub Star 趋势图" src="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
+</picture>
