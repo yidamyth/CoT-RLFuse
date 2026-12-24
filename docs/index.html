@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoT-RLFuse · ICLR 2027</title>
+  <meta name="description" content="Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization. ICLR 2027.">
+  <meta name="citation_title" content="Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization">
+  <meta name="citation_author" content="Yida Chen">
+  <meta name="citation_author" content="Huafeng Li">
+  <meta name="citation_author" content="Wen Wang">
+  <meta name="citation_author" content="Yafei Zhang">
+  <meta name="citation_author" content="Pu Li">
+  <meta name="citation_author" content="Yu Liu">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations">
+  <meta name="citation_publication_date" content="2027">
+  <meta property="og:title" content="CoT-RLFuse · ICLR 2027">
+  <meta property="og:description" content="Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization">
+  <meta property="og:image" content="https://yidamyth.github.io/CoT-RLFuse/assets/figures/figure1.png">
+  <link rel="canonical" href="https://yidamyth.github.io/CoT-RLFuse/">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body id="top">
+  <header>
+    <nav class="wide" aria-label="Project">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="30" height="30">CoT-RLFuse</a>
+      <a href="#overview">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#citation">Citation</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero wide">
+      <div class="venue">ICLR 2027</div>
+      <h1>Rethinking <span class="term">Infrared-Visible</span> Image Fusion<br> via <em>Semantic Diagnosis</em> and <em><span class="term">Reward-Driven</span> Optimization</em></h1>
+      <div class="authors">
+        <span><a href="https://yidamyth.github.io/">Yida Chen</a><sup>1</sup></span>
+        <span>Huafeng Li<sup>1*</sup></span>
+        <span>Wen Wang<sup>2</sup></span>
+        <span>Yafei Zhang<sup>1</sup></span>
+        <span>Pu Li<sup>1</sup></span>
+        <span>Yu Liu<sup>3</sup></span>
+      </div>
+      <div class="institutions">
+        <span><sup>1</sup>Kunming University of Science and Technology</span>
+        <span><sup>2</sup>Yunnan University</span>
+        <span><sup>3</sup>Hefei University of Technology</span>
+      </div>
+      <p class="note">* Corresponding author</p>
+      <div class="actions">
+        <a href="https://github.com/yidamyth/CoT-RLFuse" class="button primary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>GitHub
+        </a>
+        <a href="#citation" class="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H7q-2 0-2 3v3q0 3-3 3 3 0 3 3v3q0 3 2 3h2m6-18h2q2 0 2 3v3q0 3 3 3-3 0-3 3v3q0 3-2 3h-2"/></svg>BibTeX
+        </a>
+      </div>
+    </div>
+    <div class="content">
+      <section id="overview" aria-labelledby="summary">
+      <figure>
+        <a class="image" href="assets/figures/figure1.png" target="_blank" rel="noopener" aria-label="Open Figure 1 at full resolution in a new tab">
+          <img src="assets/figures/figure1.png" width="3030" height="1359" fetchpriority="high" alt="Fixed intensity, gradient, contrast and similarity losses on the left. Semantic diagnosis and candidate reward comparison on the right.">
+        </a>
+        <figcaption><b>Figure 1.</b> Conventional fusion with fixed losses (left) and reward-driven exploration of multiple fusion candidates (right).</figcaption>
+      </figure>
+        <div class="reading">
+          <h2 id="summary">Overview</h2>
+          <p>A sharp fused image can still hide a pedestrian or blur the outline of a vehicle. Infrared images reveal heat signatures, while visible images provide texture and structural detail. How should a fusion model balance these cues when no ground-truth fused image is available?</p>
+          <p>CoT-RLFuse examines intermediate images as fusion progresses. It first checks salient targets and global structure, then object boundaries and regional contrast, and finally local textures and artifacts. Feedback from each stage guides the next. During training, the model compares several candidate images and learns from their relative rewards.</p>
+        </div>
+      </section>
+      <section id="method">
+        <h2>Method</h2>
+        <figure>
+        <a class="image" href="assets/figures/figure2.png" target="_blank" rel="noopener" aria-label="Open Figure 2 at full resolution in a new tab">
+          <img src="assets/figures/figure2.png" width="3311" height="1985" loading="lazy" alt="CoT-RLFuse network with DINOv3 feature extraction, three stages of semantic diagnosis and a candidate generation policy.">
+        </a>
+        <figcaption><b>Figure 2.</b> The CoT-RLFuse architecture combines progressive fusion, chained semantic diagnosis and candidate-based policy optimization.</figcaption>
+      </figure>
+        <dl class="reading">
+          <dt>Hierarchical feature extraction and progressive fusion</dt>
+          <dd>A frozen DINOv3-ConvNeXt backbone supplies multi-scale visual features. Lightweight branches capture edges and local textures. The network progressively combines these representations across scales.</dd>
+          <dt>Chained semantic diagnosis and progressive regulation</dt>
+          <dd>A shared decoder reconstructs intermediate images. At stages 3, 2 and 1, a frozen Qwen3-VL-Embedding model processes each image with a stage-specific prompt. The resulting semantic vector modulates feature channels at the next finer scale.</dd>
+          <dt>Candidate generation and policy optimization</dt>
+          <dd>During training, the model perturbs the final features to generate candidates. It compares their intensity, structure and gradient rewards against the group mean to optimize the policy. At inference, it decodes the policy mean directly, without sampling or scoring candidates.</dd>
+        </dl>
+      </section>
+      <section id="citation">
+        <div class="row">
+          <h2>Citation</h2>
+          <a href="citation.bib" download>Download .bib</a>
+          <button type="button" class="button" id="copy" hidden aria-live="polite">Copy BibTeX</button>
+        </div>
+        <pre tabindex="0"><code>@inproceedings{chen2027rethinking,
+  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
+  author    = {Chen, Yida and Li, Huafeng and Wang, Wen and Zhang, Yafei and Li, Pu and Liu, Yu},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}</code></pre>
+      </section>
+    </div>
+  </main>
+  <footer class="content"><span>CoT-RLFuse &nbsp;·&nbsp; ICLR 2027</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

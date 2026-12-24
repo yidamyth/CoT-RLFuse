@@ -1,0 +1,47 @@
+<div align="center">
+
+# Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
+
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-15334c?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
+[![Project Page](https://img.shields.io/badge/Project-Page-06766d?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
+[![BibTeX](https://img.shields.io/badge/BibTeX-Citation-39587a?style=for-the-badge)](./docs/citation.bib)
+
+<a href="https://yidamyth.github.io/">Yida Chen</a><sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
+
+<sup>1</sup> 昆明理工大学 &nbsp; <sup>2</sup> 云南大学 &nbsp; <sup>3</sup> 合肥工业大学<br>
+<sup>*</sup> 通讯作者
+
+[English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
+
+</div>
+
+## CoT-RLFuse
+
+本仓库为 ICLR 2027 论文《Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization》的官方项目仓库。论文代码将于后续发布。
+
+红外图像中的行人可能在融合后变得不够明显，可见光中的纹理也可能因过度增强而产生伪影。CoT-RLFuse 在融合过程中逐层检查目标、结构和纹理的保留情况，并在训练时比较多个候选结果的相对质量，学习如何在不同场景下兼顾热目标与纹理细节。
+
+[![图 1 传统融合方法与 CoT-RLFuse 的对比](./docs/assets/figures/figure1.png)](./docs/assets/figures/figure1.png)
+
+**图 1.** 左图展示使用固定损失的传统融合方法，右图展示基于语义诊断和多候选奖励比较的融合方法。
+
+## 方法
+
+[![图 2 CoT-RLFuse 整体框架](./docs/assets/figures/figure2.png)](./docs/assets/figures/figure2.png)
+
+**图 2.** CoT-RLFuse 的整体框架包含三个模块。
+
+1. **分层特征提取与渐进式融合（DHFE-PF）**。冻结的 DINOv3-ConvNeXt 提取多尺度视觉特征，轻量化分支补充局部边缘与纹理细节。
+2. **链式语义诊断与渐进式调控（CSD-PR）**。冻结的 Qwen3-VL-Embedding 从粗到细依次检查显著目标与全局结构、目标边界与区域对比度、局部纹理与伪影。每一阶段的语义反馈用于调节下一阶段的特征通道。
+3. **候选生成与策略优化（CGPO）**。训练时，模型通过特征扰动生成多个候选结果，根据强度、结构和梯度奖励计算组内相对优势，优化候选生成策略。推理时直接解码策略均值，无需采样和计算奖励。
+
+## 引用
+
+```bibtex
+@inproceedings{chen2027rethinking,
+  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
+  author    = {Chen, Yida and Li, Huafeng and Wang, Wen and Zhang, Yafei and Li, Pu and Liu, Yu},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}
+```

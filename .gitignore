@@ -1,0 +1,30 @@
+# Local files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+
+# Python and training outputs
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+data/
+datasets/
+checkpoints/
+logs/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Manuscript sources and archives
+*.tex
+*.pdf
+*.zip
+*.tar.gz
