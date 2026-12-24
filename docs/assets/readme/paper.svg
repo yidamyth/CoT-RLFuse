@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="102" height="34" viewBox="0 0 102 34" font-family="Arial, sans-serif" font-weight="bold">
-  <rect x=".6" y=".6" width="100.8" height="32.8" rx="8" stroke="#efb7cc" fill="#fff1f6"/>
-  <rect x="10" y="8" width="30" height="18" rx="4" fill="#ac245f"/>
-  <text x="25" y="20.6" text-anchor="middle" font-size="10" fill="#fff">PDF</text>
-  <text x="47" y="22" fill="#922048" font-size="14">Paper</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="42" viewBox="-5 0 124 42" font-family="Arial, sans-serif" font-weight="bold">
+  <rect x="-2.4" y="1.6" width="118.8" height="38.8" rx="9" stroke="#f1c9d7" stroke-width="1.2" fill="#fff1f5"/>
+  <rect x="12" y="11" width="34" height="20" rx="4" fill="#ac245f"/>
+  <text x="29" y="25" text-anchor="middle" font-size="11" fill="#fff">PDF</text>
+  <text x="54" y="26.6" fill="#a12d54" font-size="16">Paper</text>
 </svg>

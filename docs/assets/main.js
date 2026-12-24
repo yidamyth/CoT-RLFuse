@@ -52,6 +52,57 @@ if (navigator.clipboard) {
   });
 }
 
+// 每个标签只切换整张原图及其图注。无脚本时原图依次展示。
+function setupFigureTabs(group) {
+  const figures = [...group.querySelectorAll('figure')];
+  const tabs = document.createElement('div');
+  tabs.className = 'figure-tabs';
+  tabs.setAttribute('role', 'tablist');
+  tabs.setAttribute('aria-label', group.getAttribute('aria-label'));
+  group.querySelector('h3').after(tabs);
+
+  function activate(index) {
+    figures.forEach((figure, i) => {
+      const selected = i === index;
+      figure.hidden = !selected;
+      tabs.children[i].tabIndex = selected ? 0 : -1;
+      tabs.children[i].setAttribute('aria-selected', selected);
+    });
+  }
+
+  figures.forEach((figure, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.id = 'tab-' + figure.id;
+    button.textContent = figure.dataset.label;
+    button.setAttribute('role', 'tab');
+    button.setAttribute('aria-controls', figure.id);
+    figure.setAttribute('role', 'tabpanel');
+    figure.setAttribute('aria-labelledby', button.id);
+    button.addEventListener('click', () => {
+      activate(i);
+      pulse(button);
+    });
+    button.addEventListener('keydown', event => {
+      const count = figures.length;
+      const target = {
+        ArrowLeft: (i + count - 1) % count,
+        ArrowRight: (i + 1) % count,
+        Home: 0,
+        End: count - 1
+      }[event.key];
+      if (target === undefined) return;
+      event.preventDefault();
+      activate(target);
+      tabs.children[target].focus();
+    });
+    tabs.append(button);
+  });
+  const linked = figures.findIndex(figure => '#' + figure.id === location.hash);
+  activate(linked < 0 ? 0 : linked);
+}
+document.querySelectorAll('.results-figures').forEach(setupFigureTabs);
+
 // 按原始尺寸显示时，让用户点击的位置位于视窗中央。
 const dialog = document.querySelector('dialog');
 const viewport = dialog.querySelector('.viewport');

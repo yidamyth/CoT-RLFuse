@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="92" height="34" viewBox="0 0 92 34" font-family="Arial, sans-serif" font-weight="bold" font-size="14">
-  <rect width="92" height="34" rx="8" fill="#175f99"/>
-  <g transform="translate(14 9)" stroke="white" fill="none" stroke-width="1.4">
-    <circle cx="8" cy="8" r="7.5"/>
-    <ellipse cx="8" cy="8" rx="3.3" ry="7.5"/>
-    <path d="M1 8h14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="42" viewBox="-5 0 124 42" font-family="Arial, sans-serif" font-weight="bold">
+  <rect x="-2.4" y="1.6" width="118.8" height="38.8" rx="9" stroke="#bfdcf3" stroke-width="1.2" fill="#ebf6ff"/>
+  <g transform="translate(32 21)" stroke="#165f92" stroke-width="1.65" fill="none">
+    <circle r="9"/><ellipse rx="4" ry="9"/><path d="M-9 0H9"/>
   </g>
-  <text x="38" y="22" fill="white">Page</text>
+  <text x="51" y="26.6" fill="#165f92" font-size="16">Page</text>
 </svg>

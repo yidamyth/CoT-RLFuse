@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="34" viewBox="0 0 96 34" font-family="Arial, sans-serif" font-weight="bold" font-size="14">
-  <rect x=".75" y=".75" width="94.5" height="32.5" rx="7" fill="#f6f0ff" stroke="#c2a4df" stroke-width="1.5"/>
-  <path d="M17 10h-1.5c-3 0 0 7-4 7 4 0 1 7 4 7H17m4-14h1.5c3 0 0 7 4 7-4 0-1 7-4 7H21" stroke="#67428f" fill="none" stroke-width="1.7" stroke-linecap="round"/>
-  <text x="34" y="22" fill="#62418c">BibTeX</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="42" viewBox="-5 0 124 42" font-family="Arial, sans-serif" font-weight="bold">
+  <rect x="-2.4" y="1.6" width="118.8" height="38.8" rx="9" stroke="#decef1" stroke-width="1.2" fill="#f6f1fe"/>
+  <path d="M24 12h-2q-2 0-2 3v3q0 3-3 3 3 0 3 3v3q0 3 2 3h2m5-18h2q2 0 2 3v3q0 3 3 3-3 0-3 3v3q0 3-2 3h-2" stroke="#674491" fill="none" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="44" y="26.6" fill="#674491" font-size="16">BibTeX</text>
 </svg>

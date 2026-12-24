@@ -1,23 +1,23 @@
 <div align="center">
 
-<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="27"></a>
+<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="48"></a>
 
 # Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
 
-<strong>Yida&nbsp;Chen</strong><sup>1&nbsp;<a href="https://orcid.org/0009-0009-8320-4669" title="Yida Chen · 0009-0009-8320-4669"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yida Chen ORCID"></a></sup>&ensp;
-<strong>Huafeng&nbsp;Li</strong><sup>1*&nbsp;<a href="https://orcid.org/0000-0003-2462-6174" title="Huafeng Li · 0000-0003-2462-6174"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Huafeng Li ORCID"></a></sup>&ensp;
-<strong>Wen&nbsp;Wang</strong><sup>2&nbsp;<a href="https://orcid.org/0009-0001-6456-9277" title="Wen Wang · 0009-0001-6456-9277"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Wen Wang ORCID"></a></sup>&ensp;
-<strong>Yafei&nbsp;Zhang</strong><sup>1&nbsp;<a href="https://orcid.org/0000-0003-2347-5642" title="Yafei Zhang · 0000-0003-2347-5642"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yafei Zhang ORCID"></a></sup>&ensp;
-<strong>Pu&nbsp;Li</strong><sup>1&nbsp;<a href="https://orcid.org/0009-0007-1410-4096" title="Pu Li · 0009-0007-1410-4096"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Pu Li ORCID"></a></sup>&ensp;
-<strong>Yu&nbsp;Liu</strong><sup>3&nbsp;<a href="https://orcid.org/0000-0003-2211-3535" title="Yu Liu · 0000-0003-2211-3535"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yu Liu ORCID"></a></sup>
+<picture><img src="./docs/assets/readme/yida-chen.svg" height="24" alt="Yida Chen 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0009-8320-4669" title="Yida Chen · 0009-0009-8320-4669"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yida Chen ORCID"></a></sup>&ensp;
+<picture><img src="./docs/assets/readme/huafeng-li.svg" height="24" alt="Huafeng Li 1*"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2462-6174" title="Huafeng Li · 0000-0003-2462-6174"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Huafeng Li ORCID"></a></sup>&ensp;
+<picture><img src="./docs/assets/readme/wen-wang.svg" height="24" alt="Wen Wang 2"></picture>&#8288;<sup><a href="https://orcid.org/0009-0001-6456-9277" title="Wen Wang · 0009-0001-6456-9277"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Wen Wang ORCID"></a></sup>&ensp;
+<picture><img src="./docs/assets/readme/yafei-zhang.svg" height="24" alt="Yafei Zhang 1"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2347-5642" title="Yafei Zhang · 0000-0003-2347-5642"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yafei Zhang ORCID"></a></sup>&ensp;
+<picture><img src="./docs/assets/readme/pu-li.svg" height="24" alt="Pu Li 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0007-1410-4096" title="Pu Li · 0009-0007-1410-4096"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Pu Li ORCID"></a></sup>&ensp;
+<picture><img src="./docs/assets/readme/yu-liu.svg" height="24" alt="Yu Liu 3"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2211-3535" title="Yu Liu · 0000-0003-2211-3535"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yu Liu ORCID"></a></sup>
 
-<sup>1</sup> 昆明理工大学 &nbsp; <sup>2</sup> 云南大学 &nbsp; <sup>3</sup> 合肥工业大学<br>
-<sup>*</sup> <a href="https://lhf12278.github.io/">通讯作者 ↗</a>
+<picture><img src="./docs/assets/readme/kmust-cn.svg" height="24" alt="1 昆明理工大学"></picture>&ensp;
+<picture><img src="./docs/assets/readme/ynu-cn.svg" height="24" alt="2 云南大学"></picture>&ensp;
+<picture><img src="./docs/assets/readme/hfut-cn.svg" height="24" alt="3 合肥工业大学"></picture><br>
+<sup>*</sup> <a href="https://lhf12278.github.io/">通讯作者</a>
 
-<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/code.svg" height="26" alt="Code"></a>&nbsp;
-<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="./docs/assets/readme/paper.svg" height="26" alt="Paper PDF"></a>&nbsp;
-<a href="#引用"><img src="./docs/assets/readme/bibtex.svg" height="26" alt="BibTeX"></a>&nbsp;
-<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" height="26" alt="Page"></a>
+<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/code.svg" height="42" alt="Code"></a>&nbsp;<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="./docs/assets/readme/paper.svg" height="42" alt="Paper PDF"></a>
+<a href="#引用"><img src="./docs/assets/readme/bibtex.svg" height="42" alt="BibTeX"></a>&nbsp;<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" height="42" alt="Page"></a>
 
 [English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
 
