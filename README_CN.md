@@ -16,8 +16,8 @@
 <picture><img src="./docs/assets/readme/hfut-cn.svg" height="24" alt="3 合肥工业大学"></picture><br>
 <sup>*</sup> <a href="https://lhf12278.github.io/">通讯作者</a>
 
-<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/code.svg?v=f7e1ae8a2b" height="42" alt="Code"></a>&nbsp;<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="./docs/assets/readme/paper.svg?v=b02efb6429" height="42" alt="Paper PDF"></a>
-<a href="#引用"><img src="./docs/assets/readme/bibtex.svg?v=5e4180883f" height="42" alt="BibTeX"></a>&nbsp;<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg?v=59cc8c56db" height="42" alt="Page"></a>
+<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/actions/code.svg" height="42" alt="Code"></a>&nbsp;<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="./docs/assets/readme/actions/paper.svg" height="42" alt="Paper PDF"></a>
+<a href="#引用"><img src="./docs/assets/readme/actions/bibtex.svg" height="42" alt="BibTeX"></a>&nbsp;<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/actions/project.svg" height="42" alt="Page"></a>
 
 [English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
 
