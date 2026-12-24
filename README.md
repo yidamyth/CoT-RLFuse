@@ -1,15 +1,23 @@
 <div align="center">
 
+<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="27"></a>
+
 # Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
 
-<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="27"></a>&nbsp;
-<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" alt="Project Page" height="27"></a>&nbsp;
-<a href="#citation"><img src="./docs/assets/readme/bibtex.svg" alt="BibTeX" height="27"></a>
-
-Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
+<strong>Yida&nbsp;Chen</strong><sup>1&nbsp;<a href="https://orcid.org/0009-0009-8320-4669" title="Yida Chen · 0009-0009-8320-4669"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yida Chen ORCID"></a></sup>&ensp;
+<strong>Huafeng&nbsp;Li</strong><sup>1*&nbsp;<a href="https://orcid.org/0000-0003-2462-6174" title="Huafeng Li · 0000-0003-2462-6174"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Huafeng Li ORCID"></a></sup>&ensp;
+<strong>Wen&nbsp;Wang</strong><sup>2&nbsp;<a href="https://orcid.org/0009-0001-6456-9277" title="Wen Wang · 0009-0001-6456-9277"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Wen Wang ORCID"></a></sup>&ensp;
+<strong>Yafei&nbsp;Zhang</strong><sup>1&nbsp;<a href="https://orcid.org/0000-0003-2347-5642" title="Yafei Zhang · 0000-0003-2347-5642"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yafei Zhang ORCID"></a></sup>&ensp;
+<strong>Pu&nbsp;Li</strong><sup>1&nbsp;<a href="https://orcid.org/0009-0007-1410-4096" title="Pu Li · 0009-0007-1410-4096"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Pu Li ORCID"></a></sup>&ensp;
+<strong>Yu&nbsp;Liu</strong><sup>3&nbsp;<a href="https://orcid.org/0000-0003-2211-3535" title="Yu Liu · 0000-0003-2211-3535"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yu Liu ORCID"></a></sup>
 
 <sup>1</sup> Kunming University of Science and Technology &nbsp; <sup>2</sup> Yunnan University &nbsp; <sup>3</sup> Hefei University of Technology<br>
-<sup>*</sup> Corresponding author
+<sup>*</sup> <a href="https://lhf12278.github.io/">Corresponding author ↗</a>
+
+<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/code.svg" height="26" alt="Code"></a>&nbsp;
+<a href="https://github.com/yidamyth/CoT-RLFuse" title="Paper PDF · Project repository until publication"><img src="./docs/assets/readme/paper.svg" height="26" alt="Paper PDF"></a>&nbsp;
+<a href="#citation"><img src="./docs/assets/readme/bibtex.svg" height="26" alt="BibTeX"></a>&nbsp;
+<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" height="26" alt="Page"></a>
 
 **English** · [简体中文](./README_CN.md) · [Project page](https://yidamyth.github.io/CoT-RLFuse/)
 
