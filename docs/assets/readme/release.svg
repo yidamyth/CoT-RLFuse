@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="72" viewBox="0 0 680 72">
+  <title>We will open-source the code when the final version of the paper is published. Thank you for your interest in CoT-RLFuse!</title>
+  <rect x=".5" y=".5" width="679" height="71" rx="11" fill="#fff2f7" stroke="#f2ccdc"/>
+  <g text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#AC245F" font-weight="bold">
+    <text x="50%" y="29">We will open-source the code when the final version of the paper is published.</text>
+    <text x="50%" y="53">Thank you for your interest in CoT-RLFuse!</text>
+  </g>
+</svg>

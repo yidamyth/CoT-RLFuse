@@ -12,6 +12,9 @@
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 94px; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
 body {
   margin: 0;
   color: var(--ink);
@@ -23,9 +26,9 @@ button { padding: 0; border: 0; background: none; color: inherit; font: inherit;
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid #238cc6; outline-offset: 4px; }
 .icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.wide, .content, .reading { width: min(100% - 48px, 1180px); margin-inline: auto; }
-.content { max-width: 1030px; }
-.reading { width: min(100%, 820px); }
+.wide, .content { width: min(100% - 48px, 1180px); margin-inline: auto; }
+/* 正文、图表和引用共用同一栏宽。 */
+.content { max-width: 820px; }
 header { position: sticky; top: 0; background: #fffffffa; z-index: 3; border-bottom: 1px solid var(--rule); }
 nav, .brand, #links, .actions, .button, footer, footer a, .row, .venue, .venue a, .viewer-bar, .viewer-bar a {
   display: flex;
@@ -34,14 +37,30 @@ nav, .brand, #links, .actions, .button, footer, footer a, .row, .venue, .venue a
 nav { min-height: 68px; font-size: 15px; font-weight: 500; }
 nav a { color: var(--ink); }
 .brand { gap: 10px; font-weight: 720; color: var(--navy); font-size: 22px; letter-spacing: -.6px; margin-right: auto; }
-#links { gap: 30px; }
-#links a { padding: 21px 0 19px; border-bottom: 2px solid transparent; }
-#links a:hover, #links a[aria-current] { color: var(--blue); border-color: #74b9e8; }
-.menu-toggle { display: none; }
+#links { gap: 9px; }
+#links a {
+  background: var(--tint);
+  color: var(--tone);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  padding: 8px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background .2s, color .2s, border-color .2s, box-shadow .2s;
+}
+#links a[href="#abstract"] { --tone: #265c8d; --tint: #eff7ff; --edge: #c5def5; }
+#links a[href="#method"] { --tone: #23684f; --tint: #eff9f3; --edge: #c1e2cf; }
+#links a[href="#experiments"] { --tone: #624590; --tint: #f6f2ff; --edge: #ded1f5; }
+#links a[href="#conclusion"] { --tone: #845123; --tint: #fff7ed; --edge: #f0d9bb; }
+#links a[href="#citation"] { --tone: #96365f; --tint: #fff3f7; --edge: #f3cedd; }
+#links a:hover, #links a:focus-visible { border-color: var(--tone); box-shadow: 0 2px 5px #1e334411; }
+#links a[aria-current] { color: white; border-color: var(--tone); background: var(--tone); }
 main { background: linear-gradient(180deg, #f2f8ff, #fafbff 245px, #fff 460px); }
 .hero { padding: 38px 0; text-align: center; }
 .venue { justify-content: center; gap: 17px; }
-.venue a { gap: 9px; color: #383d44; font: 700 26px/1 Arial, sans-serif; letter-spacing: .02em; }
+.venue a { display: inline-flex; align-items: center; flex-wrap: nowrap; gap: 7px; white-space: nowrap; color: #343e4a; font: 800 26px/1 Arial, sans-serif; }
+.venue span { transform: translateY(-1px); }
 .venue img { display: block; height: auto; }
 .venue::before, .venue::after { content: ""; width: 65px; height: 2px; background: linear-gradient(90deg, transparent, #89c5ef); }
 .venue::after { transform: rotate(180deg); }
@@ -82,28 +101,12 @@ h3 { font-size: 22px; line-height: 1.35; letter-spacing: -.015em; margin: 0 0 12
 p { margin: 0 0 1em; }
 section { margin-top: 52px; }
 section + section, footer { border-top: 1px solid var(--rule); padding-top: 44px; }
-figure { margin: 32px auto; }
-#fig1 { margin-top: 0; max-width: 960px; }
+figure { margin: 32px 0; }
+#fig1 { margin-top: 0; }
 .image { position: relative; display: block; cursor: zoom-in; }
 .image img { display: block; width: 100%; height: auto; }
-.image .icon { width: 16px; height: 16px; }
-.image span {
-  display: grid;
-  place-items: center;
-  position: absolute;
-  right: 6px;
-  top: 6px;
-  border: 1px solid var(--rule);
-  background: white;
-  padding: 8px;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px #17284726;
-  opacity: 0;
-  transition: opacity .18s;
-}
-.image:hover span, .image:focus-visible span { opacity: 1; }
 figcaption, .caption { color: var(--muted); font: 17px/1.55 var(--serif); text-align: center; }
-figcaption { max-width: 800px; margin: 16px auto 0; text-wrap: pretty; }
+figcaption { margin: 16px 0 0; text-wrap: pretty; }
 figcaption strong, .caption strong, dt { color: var(--navy); }
 .modules { margin-block: 36px 0; }
 dt { font-weight: 640; font-size: 18px; line-height: 1.5; }
@@ -114,8 +117,7 @@ dt span { display: inline-block; text-align: center; width: 90px; font: 700 14px
 dd { margin: 10px 0 26px; }
 
 /* 保留论文的最优和次优配色。窄屏下固定方法列。 */
-.results-table { margin: 32px auto 50px; max-width: 920px; }
-.table2 { max-width: 680px; }
+.results-table { margin: 32px 0 50px; }
 .caption { margin-bottom: 14px; font-size: 18px; }
 .table-scroll { overflow-x: auto; border: 1px solid #cedde9; border-radius: 12px; }
 table { border-spacing: 0; width: 100%; font-size: 16px; font-variant-numeric: tabular-nums; line-height: 1.4; }
@@ -139,18 +141,8 @@ td strong, .best::before { background: var(--best); color: #862747; }
 
 .row { justify-content: space-between; }
 .row h2 { margin: 0; }
-#copy { font-size: 14px; padding: 9px 14px; }
-#copy span { display: grid; }
-#copy svg { grid-area: 1 / 1; width: 16px; height: 16px; }
-#copy .check { opacity: 0; }
-#copy.success { color: var(--green); border-color: #96d4ab; background: #eefaf2; }
-.success .check { animation: confirm 1.05s ease both; }
-@keyframes confirm {
-  0%, 100% { opacity: 0; transform: scale(.82); }
-  18%, 78% { opacity: 1; transform: scale(1); }
-}
-#copy.success .copy { opacity: 0; }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#copy-bibtex { font-size: 14px; padding: 9px 14px; }
+#copy-bibtex svg { width: 16px; height: 16px; }
 pre { padding: 24px; background: #f3f7fc; border: 1px solid #e0e8f3; border-radius: 10px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 footer { justify-content: space-between; font-size: 14px; color: var(--muted); padding: 26px 0; margin-top: 54px; }
 footer a, .viewer-bar a { gap: 6px; }
@@ -171,21 +163,18 @@ dialog::backdrop { background: #0b1c35ce; }
   h1 br { display: none; }
   .authors { column-gap: 16px; font-size: 17px; }
   .institutions { font-size: 14px; column-gap: 12px; }
-  #links { gap: 18px; }
+  #links { gap: 6px; }
+  #links a { font-size: 13px; padding-inline: 11px; }
   th, td { padding-inline: 10px; }
 }
 @media (max-width: 760px) {
-  html { scroll-padding-top: 78px; }
+  html { scroll-padding-top: 114px; }
   .wide, .content { width: calc(100% - 36px); }
-  nav { min-height: 58px; }
-  .brand { font-size: 19px; gap: 7px; }
+  nav { flex-direction: column; gap: 7px; padding-block: 7px 10px; }
+  .brand { margin-right: 0; font-size: 19px; gap: 7px; }
   .brand img { width: 37px; height: auto; }
-  .menu-toggle { width: 42px; height: 42px; display: grid; place-items: center; }
-  .menu-toggle svg { width: 22px; height: 22px; }
-  .menu-toggle[aria-expanded=false] .close, .menu-toggle[aria-expanded=true] .menu { display: none; }
-  #links { display: none; position: absolute; background: white; top: 100%; inset-inline: 0; padding: 10px 22px 16px; border-bottom: 1px solid var(--rule); box-shadow: 0 12px 18px #203a5612; }
-  .menu-toggle[aria-expanded=true] + #links { display: block; }
-  #links a { display: block; padding: 9px 0; border-bottom: 0; }
+  #links { justify-content: center; gap: clamp(4px, 1.2vw, 8px); }
+  #links a { font-size: clamp(11px, 3vw, 14px); padding: 7px clamp(5px, 1.6vw, 12px); border-radius: 7px; }
   .hero { padding: 28px 0 30px; }
   .venue a { font-size: 21px; gap: 6px; }
   .venue img { width: 88px; }
@@ -230,8 +219,9 @@ dialog::backdrop { background: #0b1c35ce; }
 }
 @media (max-width: 377px) {
   .table1 { --visible: 2; }
+  #links { gap: 3px; }
+  #links a { padding-inline: 4px; font-size: clamp(10px, 2.95vw, 11px); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .button, .image span { transition: none; }
-  #copy.success .check { animation: none; opacity: 1; }
+  .button, #links a { transition: none; }
 }

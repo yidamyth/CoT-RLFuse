@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="34" viewBox="0 0 110 34" font-family="Arial, sans-serif" font-weight="bold" font-size="14">
+  <rect width="110" height="34" rx="7" fill="#1e3351"/>
+  <path d="M58 0h45a7 7 0 0 1 7 7v20a7 7 0 0 1-7 7H58Z" fill="#bde7d0"/>
+  <text x="29" y="22" text-anchor="middle" fill="white" letter-spacing="1">ICLR</text>
+  <text x="84" y="22" text-anchor="middle" fill="#194636">2027</text>
+</svg>

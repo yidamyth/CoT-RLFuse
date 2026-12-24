@@ -1,27 +1,25 @@
-const menu = document.querySelector('.menu-toggle');
 const links = [...document.querySelectorAll('#links a')];
 const sections = links.map(link => document.querySelector(link.hash));
+const header = document.querySelector('header');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-menu.addEventListener('click', () => {
-  menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true');
-});
-document.addEventListener('click', event => {
-  if (!menu.contains(event.target)) menu.setAttribute('aria-expanded', 'false');
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-    menu.setAttribute('aria-expanded', 'false');
-    menu.focus();
-  }
-});
+function pulse(element) {
+  if (reducedMotion.matches) return;
+  element.animate(
+    [{ transform: 'scale(1)' }, { transform: 'scale(.95)' }, { transform: 'scale(1)' }],
+    { duration: 240, easing: 'ease-out' }
+  );
+}
+links.forEach(link => link.addEventListener('click', () => pulse(link)));
 
 let current = -1;
 function markSection() {
   const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-  let index = sections.findLastIndex(section => section.getBoundingClientRect().top < 120);
+  const offset = header.offsetHeight;
+  let index = sections.findLastIndex(section => section.getBoundingClientRect().top < offset + 40);
   if (atEnd) {
     const conclusion = document.querySelector('#conclusion');
-    index = location.hash === '#conclusion' && conclusion.getBoundingClientRect().top >= 70
+    index = location.hash === '#conclusion' && conclusion.getBoundingClientRect().top >= offset
       ? sections.indexOf(conclusion) : sections.length - 1;
   }
   if (index === current) return;
@@ -31,30 +29,23 @@ function markSection() {
 }
 window.addEventListener('scroll', markSection, { passive: true });
 window.addEventListener('hashchange', markSection);
+window.addEventListener('resize', markSection);
 markSection();
 
-const copyButton = document.querySelector('#copy');
+const copyButton = document.querySelector('#copy-bibtex');
 const citation = document.querySelector('#citation code');
-const statusText = document.querySelector('#copy-status');
-let feedbackTimer;
 if (navigator.clipboard) {
   copyButton.hidden = false;
   copyButton.addEventListener('click', async () => {
-    clearTimeout(feedbackTimer);
-    copyButton.classList.remove('success');
-    statusText.textContent = '';
     try {
       await navigator.clipboard.writeText(citation.textContent);
-      copyButton.classList.add('success');
-      statusText.textContent = 'Citation added to clipboard.';
-      feedbackTimer = setTimeout(() => copyButton.classList.remove('success'), 1050);
+      pulse(copyButton);
     } catch {
       const range = document.createRange();
       range.selectNodeContents(citation);
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
-      statusText.textContent = 'Citation selected. Use your keyboard to copy.';
     }
   });
 }

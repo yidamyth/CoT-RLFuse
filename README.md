@@ -2,9 +2,9 @@
 
 # Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
 
-[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-15334c?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
-[![Project Page](https://img.shields.io/badge/Project-Page-06766d?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
-[![BibTeX](https://img.shields.io/badge/BibTeX-Citation-39587a?style=for-the-badge)](./docs/citation.bib)
+<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="27"></a>&nbsp;
+<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" alt="Project Page" height="27"></a>&nbsp;
+<a href="#citation"><img src="./docs/assets/readme/bibtex.svg" alt="BibTeX" height="27"></a>
 
 Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
 
@@ -13,7 +13,10 @@ Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhan
 
 **English** · [简体中文](./README_CN.md) · [Project page](https://yidamyth.github.io/CoT-RLFuse/)
 
-**We will open-source the code when the final version of the paper is published. Thank you for your interest in CoT-RLFuse!**
+<picture>
+  <source media="(max-width: 600px)" srcset="./docs/assets/readme/release-mobile.svg">
+  <img src="./docs/assets/readme/release.svg" alt="We will open-source the code when the final version of the paper is published. Thank you for your interest in CoT-RLFuse!">
+</picture>
 
 </div>
 
@@ -35,17 +38,6 @@ A pedestrian visible in an infrared image can fade into the background after fus
 2. **Chained semantic diagnosis and progressive regulation (CSD-PR)** uses a frozen Qwen3-VL-Embedding model to examine salient targets and global structure, object boundaries and regional contrast, then local textures and artifacts. Feedback from each stage modulates the feature channels at the next finer scale.
 3. **Candidate generation and policy optimization (CGPO)** perturbs features to produce multiple candidates during training. The model uses intensity, structure and gradient rewards to compute group-relative advantages and optimize the policy. At inference, it decodes the policy mean directly without sampling or computing rewards.
 
-## Citation
-
-```bibtex
-@inproceedings{CoT-RLFuse_2027,
-  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
-  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027}
-}
-```
-
 ## Contact
 
 If you have any questions, please email us at [yida_myth@163.com](mailto:yida_myth@163.com) or [open an issue](https://github.com/yidamyth/CoT-RLFuse/issues). We will get back to you as soon as possible.
@@ -57,3 +49,14 @@ If you have any questions, please email us at [yida_myth@163.com](mailto:yida_my
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
   <img alt="GitHub star history for CoT-RLFuse" src="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
 </picture>
+
+## Citation
+
+```bibtex
+@inproceedings{CoT-RLFuse_2027,
+  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
+  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}
+```

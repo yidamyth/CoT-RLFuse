@@ -2,9 +2,9 @@
 
 # Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
 
-[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-15334c?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
-[![Project Page](https://img.shields.io/badge/Project-Page-06766d?style=for-the-badge)](https://yidamyth.github.io/CoT-RLFuse/)
-[![BibTeX](https://img.shields.io/badge/BibTeX-Citation-39587a?style=for-the-badge)](./docs/citation.bib)
+<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="27"></a>&nbsp;
+<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/project.svg" alt="Project Page" height="27"></a>&nbsp;
+<a href="#引用"><img src="./docs/assets/readme/bibtex.svg" alt="BibTeX" height="27"></a>
 
 Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhang<sup>1</sup>, Pu Li<sup>1</sup>, Yu Liu<sup>3</sup>
 
@@ -13,7 +13,7 @@ Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhan
 
 [English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
 
-**我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！**
+<img src="./docs/assets/readme/release-cn.svg" alt="我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！">
 
 </div>
 
@@ -35,17 +35,6 @@ Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhan
 2. **链式语义诊断与渐进式调控（CSD-PR）**。冻结的 Qwen3-VL-Embedding 从粗到细依次检查显著目标与全局结构、目标边界与区域对比度、局部纹理与伪影。每一阶段的语义反馈用于调节下一阶段的特征通道。
 3. **候选生成与策略优化（CGPO）**。训练时，模型通过特征扰动生成多个候选结果，根据强度、结构和梯度奖励计算组内相对优势，优化候选生成策略。推理时直接解码策略均值，无需采样和计算奖励。
 
-## 引用
-
-```bibtex
-@inproceedings{CoT-RLFuse_2027,
-  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
-  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027}
-}
-```
-
 ## 联系方式
 
 如有任何问题，欢迎通过邮件 [yida_myth@163.com](mailto:yida_myth@163.com) 联系我们，也可以在 [GitHub Issues](https://github.com/yidamyth/CoT-RLFuse/issues) 中提问。我们会尽快回复。
@@ -57,3 +46,14 @@ Yida Chen<sup>1</sup>, Huafeng Li<sup>1*</sup>, Wen Wang<sup>2</sup>, Yafei Zhan
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
   <img alt="CoT-RLFuse 的 GitHub Star 趋势图" src="https://api.star-history.com/svg?repos=yidamyth/CoT-RLFuse&amp;type=Date">
 </picture>
+
+## 引用
+
+```bibtex
+@inproceedings{CoT-RLFuse_2027,
+  title     = {Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization},
+  author    = {Yida Chen and Huafeng Li and Wen Wang and Yafei Zhang and Pu Li and Yu Liu},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}
+```

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478" height="72" viewBox="0 0 478 72">
+  <title>我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！</title>
+  <rect x=".5" y=".5" width="477" height="71" rx="11" fill="#fff2f7" stroke="#f2ccdc"/>
+  <g text-anchor="middle" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#AC245F" font-weight="bold">
+    <text x="50%" y="29">我们将在论文正式版发布时同步开源代码。</text>
+    <text x="50%" y="53">感谢您对 CoT-RLFuse 的关注！</text>
+  </g>
+</svg>
