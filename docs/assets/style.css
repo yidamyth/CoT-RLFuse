@@ -101,20 +101,31 @@ sup { padding: 0 2px; }
 .note a { display: inline-block; padding: 2px 4px; color: var(--muted); transition: color .18s, transform .18s; }
 .note a:is(:hover, :focus-visible) { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; transform: translateY(-1px); }
 .actions { margin-top: 20px; gap: 10px; justify-content: center; }
-.code-link { --tone: #273f61; --tint: #edf2f9; --edge: #c9d5e5; }
-.paper-link { --tone: #a12d54; --tint: #fff1f5; --edge: #f1c9d7; }
-.bib-link { --tone: #674491; --tint: #f6f1fe; --edge: #decef1; }
-.page-link { --tone: #165f92; --tint: #ebf6ff; --edge: #bfdcf3; }
+.code-link { --tone: #526881; --tint: #f4f7fb; --edge: #d7e1eb; }
+.paper-link { --tone: #91536b; --tint: #fdf5f7; --edge: #eed9e1; }
+.bib-link { --tone: #705d91; --tint: #f8f6fc; --edge: #e2dcef; }
+.page-link { --tone: #3f6a83; --tint: #f2f8fb; --edge: #d3e5ee; }
 .actions .button {
-  min-width: 119px;
+  min-width: 120px;
   min-height: 44px;
+  padding: 10px 18px;
   background: var(--tint);
   border-color: var(--edge);
   color: var(--tone);
 }
 .actions .icon { width: 19px; height: 19px; }
+.actions .github-icon {
+  width: 19px;
+  height: 19px;
+  background: currentColor;
+  mask: url("github.svg") center / contain no-repeat;
+}
 .actions .paper { width: 21px; height: 21px; stroke-width: 1.65; }
-.actions a:is(:hover, :focus-visible) { transform: translateY(-2px); border-color: var(--tone); box-shadow: 0 4px 10px #152e4b16; }
+.actions .button:is(:hover, :focus-visible) {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--tone) 32%, var(--edge));
+  box-shadow: 0 3px 8px #152e4b0f;
+}
 .button {
   justify-content: center;
   gap: 9px;
@@ -128,7 +139,7 @@ sup { padding: 0 2px; }
   font-weight: 600;
   transition: border-color .18s, background .18s, color .18s, transform .18s, box-shadow .18s;
 }
-.button:hover { border-color: var(--blue); color: var(--blue); }
+#copy-bibtex:hover { border-color: var(--blue); color: var(--blue); }
 h2 { font-size: 36px; letter-spacing: -.025em; line-height: 1.2; margin: 0 0 24px; }
 h3 { font-size: 22px; line-height: 1.35; letter-spacing: -.015em; margin: 0 0 12px; }
 p { margin: 0 0 1em; }
@@ -255,7 +266,7 @@ dialog::backdrop { background: #0b1c35ce; }
   .authors { display: grid; grid-template-columns: repeat(3,auto); font-size: 16px; line-height: 1.6; gap: 4px 18px; }
   .institutions { flex-direction: column; align-items: center; font-size: 13px; line-height: 1.6; margin: 12px auto 0; }
   .note { font-size: 12px; }
-  .actions { margin-top: 17px; gap: 8px; }
+  .actions { display: grid; grid-template-columns: repeat(4, minmax(0, 120px)); margin-top: 17px; gap: 8px; }
   .actions .button { min-width: 0; padding: 10px 15px; gap: 7px; font-size: 14px; }
   .results-figures { margin-bottom: 36px; }
   body { font-size: 16px; line-height: 1.65; }
@@ -287,7 +298,7 @@ dialog::backdrop { background: #0b1c35ce; }
   .table1 .key { display: grid; grid-template-columns: auto auto; }
 }
 @media (max-width: 510px) {
-  .actions { display: grid; grid-template-columns: 1fr 1fr; max-width: 310px; margin-inline: auto; }
+  .actions { grid-template-columns: 1fr 1fr; max-width: 310px; margin-inline: auto; }
   .authors { grid-template-columns: auto auto; column-gap: 22px; }
 }
 @media (max-width: 485px) {
@@ -306,5 +317,5 @@ dialog::backdrop { background: #0b1c35ce; }
 }
 @media (prefers-reduced-motion: reduce) {
   .button, #links a, .note a, .figure-tabs button, .orcid img { transition: none; }
-  .actions a:is(:hover, :focus-visible), .note a:is(:hover, :focus-visible), .orcid:is(:hover, :focus-visible) img { transform: none; }
+  .actions .button:is(:hover, :focus-visible), .note a:is(:hover, :focus-visible), .orcid:is(:hover, :focus-visible) img { transform: none; }
 }
