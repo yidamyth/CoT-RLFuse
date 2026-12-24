@@ -171,15 +171,7 @@ thead th { background: #eaf3fc; padding-block: 14px; color: #203f64; font-weight
 thead i { font: italic 18px var(--serif); }
 thead sub { font-size: .78em; }
 .direction { color: var(--blue); }
-tbody th { font-weight: 500; padding-block: 8px; line-height: 1.3; }
-tbody th small {
-  display: block;
-  margin-top: 2px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: .015em;
-}
+tbody th { font-weight: 500; }
 tbody :is(th, td) { border-top: 1px solid #e4ebf3; }
 tbody tr:nth-child(even) > * { background: #f8fafd; }
 tbody tr:hover > * { background: #f1f7fe; }
@@ -290,8 +282,6 @@ dialog::backdrop { background: #0b1c35ce; }
   .results-table { margin: 26px auto 38px; }
   table { font-size: 14px; }
   th, td { padding: 10px 11px; }
-  tbody th { padding-block: 7px; }
-  tbody th small { font-size: 11px; }
   th:first-child { padding-left: 12px; }
   .key { gap: 4px 12px; font-size: 12px; }
   pre { padding: 14px; }
