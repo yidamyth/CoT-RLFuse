@@ -1,27 +1,27 @@
 <div align="center">
 
-<a href="https://iclr.cc/Conferences/2027"><img src="./docs/assets/readme/conference.svg" alt="ICLR 2027" height="48"></a>
+<a href="https://iclr.cc/Conferences/2027"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/conference.svg" alt="ICLR 2027" width="354" height="48"></a>
 
 # Rethinking Infrared-Visible Image Fusion via Semantic Diagnosis and Reward-Driven Optimization
 
-<picture><img src="./docs/assets/readme/yida-chen.svg" height="24" alt="Yida Chen 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0009-8320-4669" title="Yida Chen · 0009-0009-8320-4669"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yida Chen ORCID"></a></sup>&ensp;
-<picture><img src="./docs/assets/readme/huafeng-li.svg" height="24" alt="Huafeng Li 1*"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2462-6174" title="Huafeng Li · 0000-0003-2462-6174"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Huafeng Li ORCID"></a></sup>&ensp;
-<picture><img src="./docs/assets/readme/wen-wang.svg" height="24" alt="Wen Wang 2"></picture>&#8288;<sup><a href="https://orcid.org/0009-0001-6456-9277" title="Wen Wang · 0009-0001-6456-9277"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Wen Wang ORCID"></a></sup>&ensp;
-<picture><img src="./docs/assets/readme/yafei-zhang.svg" height="24" alt="Yafei Zhang 1"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2347-5642" title="Yafei Zhang · 0000-0003-2347-5642"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yafei Zhang ORCID"></a></sup>&ensp;
-<picture><img src="./docs/assets/readme/pu-li.svg" height="24" alt="Pu Li 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0007-1410-4096" title="Pu Li · 0009-0007-1410-4096"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Pu Li ORCID"></a></sup>&ensp;
-<picture><img src="./docs/assets/readme/yu-liu.svg" height="24" alt="Yu Liu 3"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2211-3535" title="Yu Liu · 0000-0003-2211-3535"><img src="./docs/assets/orcid.svg" width="15" height="15" alt="Yu Liu ORCID"></a></sup>
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/yida-chen.svg" width="91" height="24" alt="Yida Chen 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0009-8320-4669" title="Yida Chen · 0009-0009-8320-4669"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Yida Chen ORCID"></a></sup>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/huafeng-li.svg" width="102" height="24" alt="Huafeng Li 1*"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2462-6174" title="Huafeng Li · 0000-0003-2462-6174"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Huafeng Li ORCID"></a></sup>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/wen-wang.svg" width="95" height="24" alt="Wen Wang 2"></picture>&#8288;<sup><a href="https://orcid.org/0009-0001-6456-9277" title="Wen Wang · 0009-0001-6456-9277"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Wen Wang ORCID"></a></sup>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/yafei-zhang.svg" width="104" height="24" alt="Yafei Zhang 1"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2347-5642" title="Yafei Zhang · 0000-0003-2347-5642"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Yafei Zhang ORCID"></a></sup>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/pu-li.svg" width="51" height="24" alt="Pu Li 1"></picture>&#8288;<sup><a href="https://orcid.org/0009-0007-1410-4096" title="Pu Li · 0009-0007-1410-4096"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Pu Li ORCID"></a></sup>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/yu-liu.svg" width="61" height="24" alt="Yu Liu 3"></picture>&#8288;<sup><a href="https://orcid.org/0000-0003-2211-3535" title="Yu Liu · 0000-0003-2211-3535"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/orcid.svg" width="15" height="15" alt="Yu Liu ORCID"></a></sup>
 
-<picture><img src="./docs/assets/readme/kmust-cn.svg" height="24" alt="1 昆明理工大学"></picture>&ensp;
-<picture><img src="./docs/assets/readme/ynu-cn.svg" height="24" alt="2 云南大学"></picture>&ensp;
-<picture><img src="./docs/assets/readme/hfut-cn.svg" height="24" alt="3 合肥工业大学"></picture><br>
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/kmust-cn.svg" width="100" height="24" alt="1 昆明理工大学"></picture>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/ynu-cn.svg" width="70" height="24" alt="2 云南大学"></picture>&ensp;
+<picture><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/hfut-cn.svg" width="100" height="24" alt="3 合肥工业大学"></picture><br>
 <sup>*</sup> <a href="https://lhf12278.github.io/">通讯作者</a>
 
-<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="./docs/assets/readme/actions/code.svg" height="42" alt="Code"></a>&nbsp;<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="./docs/assets/readme/actions/paper.svg" height="42" alt="Paper PDF"></a>
-<a href="#引用"><img src="./docs/assets/readme/actions/bibtex.svg" height="42" alt="BibTeX"></a>&nbsp;<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="./docs/assets/readme/actions/project.svg" height="42" alt="Page"></a>
+<a href="https://github.com/yidamyth/CoT-RLFuse/tree/main"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/actions/code.svg" width="124" height="42" alt="Code"></a>&nbsp;<a href="https://github.com/yidamyth/CoT-RLFuse" title="论文 PDF 暂时指向项目仓库"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/actions/paper.svg" width="124" height="42" alt="Paper PDF"></a>
+<a href="#引用"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/actions/bibtex.svg" width="124" height="42" alt="BibTeX"></a>&nbsp;<a href="https://yidamyth.github.io/CoT-RLFuse/"><img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/actions/project.svg" width="124" height="42" alt="Page"></a>
 
 [English](./README.md) · **简体中文** · [项目主页](https://yidamyth.github.io/CoT-RLFuse/)
 
-<img src="./docs/assets/readme/release-cn.svg" alt="我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！">
+<img src="https://yidamyth.github.io/CoT-RLFuse/assets/readme/release-cn.svg" alt="我们将在论文正式版发布时同步开源代码。感谢您对 CoT-RLFuse 的关注！">
 
 </div>
 
@@ -29,13 +29,13 @@
 
 红外图像中的行人可能在融合后变得不够明显，可见光中的纹理也可能因过度增强而产生伪影。CoT-RLFuse 在融合过程中逐层检查目标、结构和纹理的保留情况，并在训练时比较多个候选结果的相对质量，学习如何在不同场景下兼顾热目标与纹理细节。
 
-[![图 1 传统融合方法与 CoT-RLFuse 的对比](./docs/assets/figures/figure1.png)](./docs/assets/figures/figure1.png)
+[![图 1 传统融合方法与 CoT-RLFuse 的对比](https://yidamyth.github.io/CoT-RLFuse/assets/figures/figure1.png)](./docs/assets/figures/figure1.png)
 
 **图 1.** 左图展示使用固定损失的传统融合方法，右图展示基于语义诊断和多候选奖励比较的融合方法。
 
 ## 方法
 
-[![图 2 CoT-RLFuse 整体框架](./docs/assets/figures/figure2.png)](./docs/assets/figures/figure2.png)
+[![图 2 CoT-RLFuse 整体框架](https://yidamyth.github.io/CoT-RLFuse/assets/figures/figure2.png)](./docs/assets/figures/figure2.png)
 
 **图 2.** CoT-RLFuse 的整体框架包含三个模块。
 
